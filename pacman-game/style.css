@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #000;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.score-container, .lives-container {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #FFFF00;
+}
+
+#gameCanvas {
+    border: 2px solid #1919A6;
+    background-color: #000;
+}
+
+.controls {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.controls-row {
+    display: flex;
+    justify-content: center;
+    margin: 5px 0;
+}
+
+button {
+    width: 60px;
+    height: 60px;
+    margin: 0 5px;
+    font-size: 24px;
+    background-color: #1919A6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:active {
+    background-color: #3333CC;
+}
+
+.instructions {
+    max-width: 600px;
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+.instructions h2 {
+    color: #FFFF00;
+}
+
+@media (max-width: 500px) {
+    #gameCanvas {
+        width: 100%;
+        height: auto;
+    }
+}
